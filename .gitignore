@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.env
+MCP_Server/node_modules/
+MCP_Server/.env
+MCP_Server/.DS_Store
+MCP_Server/.vscode/
